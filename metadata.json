@@ -1,0 +1,8 @@
+{
+  "name": "Inspectly 2.0 Prototype",
+  "description": "AI-drevet Voice-to-Text KLS-Dagbog prototype for byggepladser.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
